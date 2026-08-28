@@ -1,21 +1,21 @@
 product_id,name,category,quantity_on_hand,reorder_threshold,standard_reorder_qty,unit_cost,vendor
-SK-101,Canon EOS R50 Mirrorless Body,Cameras,4,6,10,679.00,Canon USA
-SK-102,Sony A6400 Mirrorless Body,Cameras,9,5,10,749.00,Sony Imaging
-SK-103,Fujifilm X-T30 II Body,Cameras,2,5,8,799.00,Fujifilm North America
-SK-104,Nikon Z50 Mirrorless Body,Cameras,7,5,10,699.00,Nikon USA
-SK-110,Canon RF 50mm f/1.8 Lens,Lenses,3,8,15,199.00,Canon USA
-SK-111,Sony 18-135mm f/3.5-5.6 Lens,Lenses,6,6,12,499.00,Sony Imaging
-SK-112,Sigma 18-50mm f/2.8 Lens,Lenses,11,6,12,449.00,Sigma Corp
-SK-120,SanDisk Extreme Pro 128GB SD Card,Memory Cards,14,20,40,29.99,SanDisk Distribution
-SK-121,SanDisk Extreme Pro 256GB SD Card,Memory Cards,8,20,40,49.99,SanDisk Distribution
-SK-122,Lexar Professional 64GB SD Card,Memory Cards,25,15,30,17.99,Lexar Media
-SK-130,Peak Design Everyday Backpack 20L,Bags,5,4,8,259.95,Peak Design
-SK-131,Lowepro ProTactic 350 AW II,Bags,2,4,8,229.99,Lowepro Distribution
-SK-140,Manfrotto Compact Action Tripod,Tripods,3,6,10,49.95,Manfrotto Group
-SK-141,Peak Design Travel Tripod,Tripods,1,4,6,599.95,Peak Design
-SK-150,Canon LP-E17 Battery,Batteries,18,15,30,54.99,Canon USA
-SK-151,Sony NP-FZ100 Battery,Batteries,6,10,20,64.99,Sony Imaging
-SK-160,Neewer 660 LED Video Light,Lighting,9,5,10,89.99,Neewer Direct
-SK-161,Godox V1 Round Head Flash,Lighting,4,4,8,259.00,Godox Photo Equipment
-SK-170,Rode VideoMic Pro+,Audio,3,5,10,299.00,Rode Microphones
-SK-171,DJI Mic Wireless Lavalier System,Audio,7,6,12,329.00,DJI North America
+SK-100,Stainless Steel Water Bottle 24oz,Drinkware,54,25,40,6.75,BrightPack Goods
+SK-101,Canvas Tote Bag,Bags,18,20,30,3.20,ThreadLine Textiles
+SK-102,Bamboo Cutting Board,Kitchen,7,10,20,9.40,GreenGrain Supply
+SK-103,Ceramic Coffee Mug,Drinkware,63,30,50,2.90,BrightPack Goods
+SK-104,Cotton Tote Bag (Small),Bags,41,20,30,2.10,ThreadLine Textiles
+SK-105,Silicone Baking Mat,Kitchen,5,8,15,4.60,GreenGrain Supply
+SK-106,Insulated Travel Mug,Drinkware,9,15,25,8.20,BrightPack Goods
+SK-107,Recycled Notebook (A5),Stationery,72,30,50,1.85,PaperCycle Co.
+SK-108,Gel Pen 4-Pack,Stationery,13,20,40,3.50,PaperCycle Co.
+SK-109,Wool Beanie,Apparel,22,15,25,7.00,ThreadLine Textiles
+SK-110,Bamboo Utensil Set,Kitchen,31,15,25,5.30,GreenGrain Supply
+SK-111,Enamel Camping Cup,Drinkware,4,10,20,4.10,BrightPack Goods
+SK-112,Sticky Note Cube,Stationery,58,25,40,2.25,PaperCycle Co.
+SK-113,Cotton Zip Pouch,Bags,16,15,25,3.75,ThreadLine Textiles
+SK-114,Reusable Produce Bags (Set of 5),Kitchen,11,12,20,4.90,GreenGrain Supply
+SK-115,Denim Tote Bag,Bags,3,10,20,6.10,ThreadLine Textiles
+SK-116,Wireless Mouse Pad,Stationery,27,20,30,3.00,PaperCycle Co.
+SK-117,Wool Scarf,Apparel,8,10,15,11.50,ThreadLine Textiles
+SK-118,Glass Storage Jar Set,Kitchen,45,20,35,7.85,GreenGrain Supply
+SK-119,Recycled Pencil Set,Stationery,2,15,30,2.40,PaperCycle Co.

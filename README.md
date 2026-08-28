@@ -1,9 +1,16 @@
 # Camera Store Inventory Agent
 
-A tool-calling AI agent that checks a camera store's inventory, flags
+A tool-calling AI agent that checks a retail store's inventory, flags
 products below their reorder threshold, and calculates how much to reorder.
 Built as a hands-on exercise in giving a language model real tools to call
 rather than hardcoded logic.
+
+**Note on the sample data:** the CSV shipped in this repo is the generic
+practice dataset used to build and test the agent, a small housewares
+catalog (drinkware, bags, kitchen goods, stationery, apparel), not actual
+camera store inventory. The agent's logic is store-agnostic: point it at
+any CSV with the same columns (including real camera gear) and it works
+the same way.
 
 ## How It Works
 
@@ -31,7 +38,7 @@ The agent runs a perceive, reason, act, observe loop:
 | Path | Description |
 |---|---|
 | [`inventory_agent.py`](inventory_agent.py) | The agent: tool definitions, the agent loop, and the entry point |
-| [`data/products.csv`](data/products.csv) | Sample inventory data (20 camera store SKUs across cameras, lenses, memory cards, bags, tripods, batteries, lighting, and audio) |
+| [`data/products.csv`](data/products.csv) | Sample inventory data (20 SKUs across drinkware, bags, kitchen goods, stationery, and apparel) |
 | `requirements.txt` | Python dependencies |
 | `.env.example` | Template for the API key the agent needs |
 
@@ -51,13 +58,34 @@ python inventory_agent.py
 
 The agent will check all 20 products in `data/products.csv`, identify the
 ones under their reorder threshold, and report back how much to reorder and
-at what cost. Swap in your own CSV (same columns) to point it at a
-different inventory.
+at what cost. Swap in your own CSV (same columns: `product_id`, `name`,
+`category`, `quantity_on_hand`, `reorder_threshold`, `standard_reorder_qty`,
+`unit_cost`, `vendor`) to point it at a different inventory, including an
+actual camera store catalog.
 
 ## Tech Stack
 
 Python 3, pandas, the OpenAI Python client (pointed at DeepSeek's API),
 python-dotenv.
+
+## Notes on Building This
+
+This started from a class demo that used hardcoded inventory data. I changed
+it to load from a CSV file instead (`pd.read_csv`), since I wanted the agent
+checking something closer to a real inventory table rather than values typed
+directly into the script.
+
+The tool function step (`check_inventory_status` and `calculate_reorder_amount`)
+took the most iteration. I rewrote that section several times before landing
+on two functions with clear, single-purpose descriptions, since the tool
+descriptions are the only thing the model actually sees when deciding what to
+call. My code never reaches the model, only that schema does.
+
+I looked at LangChain after this was mostly finished and could see it would
+shorten a few pieces of the code, especially the manual agent loop. I kept
+this version as a raw OpenAI-style tool-calling loop on purpose, since
+building it by hand made the perceive, reason, act, observe cycle concrete
+instead of abstracted behind a framework.
 
 ## About This Project
 
