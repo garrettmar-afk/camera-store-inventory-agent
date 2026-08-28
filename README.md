@@ -90,4 +90,4 @@ instead of abstracted behind a framework.
 ## About This Project
 
 Built as an individual exercise in tool calling agent design for a data
-analytics course. All code is my own work.
+analytics course. 
