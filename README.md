@@ -83,11 +83,11 @@ call. My code never reaches the model, only that schema does.
 
 I looked at LangChain after this was mostly finished and could see it would
 shorten a few pieces of the code, especially the manual agent loop. I kept
-this version as a raw OpenAI-style tool-calling loop on purpose, since
+this version as a raw OpenAI style tool calling loop on purpose, since
 building it by hand made the perceive, reason, act, observe cycle concrete
 instead of abstracted behind a framework.
 
 ## About This Project
 
-Built as an individual exercise in tool-calling agent design for a data
+Built as an individual exercise in tool calling agent design for a data
 analytics course. All code is my own work.
